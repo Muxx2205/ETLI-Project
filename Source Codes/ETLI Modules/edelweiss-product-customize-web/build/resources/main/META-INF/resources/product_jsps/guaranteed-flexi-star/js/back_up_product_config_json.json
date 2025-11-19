@@ -1,0 +1,499 @@
+{
+    "planOption": [
+        {
+            "label": "Lumpsum",
+            "value": "1"
+        },
+        {
+            "label": "Lumpsum + Income",
+            "value": "2"
+        }
+    ],
+    "planOptionDefVal": "2",
+    "lumpsum": {
+        "optionVal": "1",
+        "investmentAmt": "5000",
+        "paymentOption": [
+            {
+                "label": "Annual",
+                "value": "1"
+            },
+            {
+                "label": "Semi-Annual",
+                "value": "2"
+            },
+            {
+                "label": "Quarterly",
+                "value": "3"
+            },
+            {
+                "label": "Monthly",
+                "value": "4"
+            }
+        ],
+        "sumAssuredMultiple": {
+			"sumAssuredMultipleDefaultList":[
+				{"label": "5","value": "5"},
+				{"label": "7","value": "7"},
+				{"label": "10","value": "10"}
+			],
+			"sumAssuredMultipleScenario":[
+				{
+					"sadVal": [
+						{"label": "10","value": "10"},
+						{"label": "7","value": "7"}			
+					],
+					"defaultVal": "10",
+					"minAge": 0,
+					"maxAge": 49
+				},
+				{
+					"sadVal": [
+						{"label": "10","value": "10"},
+						{"label": "5","value": "5"}			
+					],
+					"defaultVal": "10",
+					"minAge": 50,
+					"maxAge": 65
+				},
+				{
+					"sadVal": [
+						{"label": "5","value": "5"}			
+					],
+					"defaultVal": "5",
+					"minAge": 66,
+					"maxAge": 70
+				}
+			]
+		},
+        "payFor": {
+			"payForVal":[
+				{
+					"min":5,
+					"max":8,
+					"ifPT":"10"
+				},
+				{
+					"min":5,
+					"max":8,
+					"ifPT":"11"
+				},
+				{
+					"min":5,
+					"max":8,
+					"ifPT":"12"
+				},
+				{
+					"min":5,
+					"max":8,
+					"ifPT":"13"
+				},
+				{
+					"min":5,
+					"max":8,
+					"ifPT":"14"
+				}
+			],
+			"payForDefault":{
+				"min":5,
+				"max":12
+			}
+        },
+        "isEdelWeissEmployee": [
+            {
+                "label": "No",
+                "value": "1"
+            },
+            {
+                "label": "Yes",
+                "value": "3"
+            }
+        ],
+        "investingFor": [
+            {
+                "label": "Myself",
+                "value": "Myself"
+            },
+            {
+                "label": "Family",
+                "value": "Family"
+            }
+        ],
+        "policyTerm": [
+            {
+                "payFor": [
+                    "5",
+                    "6",
+                    "7",
+                    "8"
+                ],
+                "min": 10,
+                "max": 40
+            },
+            {
+                "payFor": [
+                    "9",
+                    "10",
+                    "11",
+                    "12"
+                ],
+                "min": 15,
+                "max": 40
+            }
+        ],
+        "lumsumDefault": {
+            "investmentAmt": "5000",
+            "payFor": "8",
+            "paymentOption": "4",
+            "sumAssuredMultiple": "10",
+            "investingFor": "Myself",
+            "policyTerm": "15",
+            "isEdelWeissEmployee": "1"
+        }
+    },
+    "lumpsumPlusIncome": {
+        "optionVal": "2",
+        "investmentAmt": "5000",
+        "incomePayoutType": [
+            {
+                "value": "9",
+                "label": "Early"
+            },
+			{
+                "value": "45",
+                "label": "Deferred"
+            }
+        ],
+        "payoutIncreasingPercentage": [
+            {
+                "label": "10",
+                "value": "10"
+            },
+            {
+                "label": "20",
+                "value": "20"
+            },
+            {
+                "label": "30",
+                "value": "30"
+            },
+            {
+                "label": "40",
+                "value": "40"
+            },
+            {
+                "label": "50",
+                "value": "50"
+            },
+            {
+                "label": "60",
+                "value": "60"
+            },
+            {
+                "label": "70",
+                "value": "70"
+            },
+            {
+                "label": "80",
+                "value": "80"
+            },
+            {
+                "label": "90",
+                "value": "90"
+            },
+            {
+                "label": "100",
+                "value": "100"
+            }
+        ],
+        "paymentOption": [
+            {
+                "label": "Annual",
+                "value": "1"
+            },
+            {
+                "label": "Semi-Annual",
+                "value": "2"
+            },
+            {
+                "label": "Quarterly",
+                "value": "3"
+            },
+            {
+                "label": "Monthly",
+                "value": "4"
+            }
+        ],
+        "sumAssuredMultiple": {
+			"sumAssuredMultipleDefaultList":[
+				{"label": "5","value": "5"},
+				{"label": "7","value": "7"},
+				{"label": "10","value": "10"}
+			],
+			"sumAssuredMultipleScenario":[
+				{
+					"sadVal": [
+						{"label": "10","value": "10"},
+						{"label": "7","value": "7"}			
+					],
+					"defaultVal": "10",
+					"minAge": 0,
+					"maxAge": 49
+				},
+				{
+					"sadVal": [
+						{"label": "10","value": "10"},
+						{"label": "5","value": "5"}			
+					],
+					"defaultVal": "10",
+					"minAge": 50,
+					"maxAge": 65
+				},
+				{
+					"sadVal": [
+						{"label": "5","value": "5"}			
+					],
+					"defaultVal": "5",
+					"minAge": 66,
+					"maxAge": 70
+				}
+			]
+		},
+        "incomeDuration": [
+            {
+                "label": "10",
+                "value": "3"
+            },
+            {
+                "label": "15",
+                "value": "4"
+            },
+            {
+                "label": "20",
+                "value": "5"
+            },
+            {
+                "label": "25",
+                "value": "6"
+            },
+            {
+                "label": "30",
+                "value": "7"
+            },
+            {
+                "label": "35",
+                "value": "8"
+            }
+        ],
+        "incomePayoutTime": [
+            {
+                "label": "Start Of Year",
+                "value": "37"
+            },
+            {
+                "label": "End Of Year",
+                "value": "38"
+            }
+        ],
+		"incomeStartPoint": [
+			{
+				"ifPayoutType": "9",
+				"defaultISPVal": "1",
+				"ifPpt": [5,6,7,8,9,10,11,12],
+				"ISPList": [
+					{
+						"label": "1",
+						"value": "21"
+					},
+					{
+						"label": "2",
+						"value": "22"
+					},
+					{
+						"label": "5",
+						"value": "25"
+					}
+				]	
+			},
+			{
+				"ifPayoutType": "45",
+				"defaultISPVal": "27",
+				"ifPpt": [5],
+				"ISPList": [
+					{
+						"label": "7",
+						"value": "27"
+					}
+				]	
+			},
+			{
+				"ifPayoutType": "45",
+				"defaultISPVal": "28",
+				"ifPpt": [6],
+				"ISPList": [
+					{
+						"label": "8",
+						"value": "28"
+					}
+				]	
+			},
+			{
+				"ifPayoutType": "45",
+				"defaultISPVal": "29",
+				"ifPpt": [7],
+				"ISPList": [
+					{
+						"label": "9",
+						"value": "29"
+					}
+				]	
+			},
+			{
+				"ifPayoutType": "45",
+				"defaultISPVal": "30",
+				"ifPpt": [8],
+				"ISPList": [
+					{
+						"label": "10",
+						"value": "30"
+					}
+				]	
+			},
+			{
+				"ifPayoutType": "45",
+				"defaultISPVal": "31",
+				"ifPpt": [9],
+				"ISPList": [
+					{
+						"label": "11",
+						"value": "31"
+					}
+				]	
+			},
+			{
+				"ifPayoutType": "45",
+				"defaultISPVal": "32",
+				"ifPpt": [10],
+				"ISPList": [
+					{
+						"label": "12",
+						"value": "32"
+					}
+				]	
+			},
+			{
+				"ifPayoutType": "45",
+				"defaultISPVal": "33",
+				"ifPpt": [11],
+				"ISPList": [
+					{
+						"label": "13",
+						"value": "33"
+					}
+				]	
+			},
+			{
+				"ifPayoutType": "45",
+				"defaultISPVal": "34",
+				"ifPpt": [12],
+				"ISPList": [
+					{
+						"label": "1",
+						"value": "21"
+					},
+					{
+						"label": "2",
+						"value": "22"
+					},
+					{
+						"label": "14",
+						"value": "34"
+					}
+				]	
+			}
+		],
+		"payFor": {
+            "min": 5,
+            "max": 12
+        },
+        "isEdelWeissEmployee": [
+            {
+                "label": "No",
+                "value": "1"
+            },
+            {
+                "label": "Yes",
+                "value": "3"
+            }
+        ],
+        "cashBack": [
+            {
+                "label": "No",
+                "value": "36"
+            },
+            {
+                "label": "Yes",
+                "value": "35"
+            }
+        ],
+        "cashBackPercentage": [
+			{
+				"ifCashBack": "36",
+				"defaultCBPVal":"40",
+				"CBPList":[
+					{
+						"label": "0%",
+						"value": "40"
+					}
+				]
+            },
+			{
+				"ifCashBack": "35",
+				"defaultCBPVal":"41",
+				"CBPList":[
+					{
+						"label": "5%",
+						"value": "41"
+					},
+					{
+						"label": "20%",
+						"value": "42"
+					},
+					{
+						"label": "30%",
+						"value": "43"
+					},
+					{
+						"label": "40%",
+						"value": "44"
+					}
+				]
+            }
+        ],
+        "investingFor": [
+            {
+                "label": "Myself",
+                "value": "Myself"
+            },
+            {
+                "label": "Family",
+                "value": "Family"
+            }
+        ],
+        "lumpsumPlusIncomeDefault": {
+            "investmentAmt": "5000",
+            "incomePayoutType": "9",
+            "payoutIncreasingPercentage": "20",
+            "paymentOption": "1",
+            "sumAssuredMultiple": "10",
+            "incomeDuration": "4",
+            "incomePayoutTime": "37",
+            "incomeStartPoint": "22",
+            "payFor": "10",
+            "cashBack": "36",
+            "cashBackPercentage": "40",
+            "investingFor": "Myself",
+            "isEdelWeissEmployee": "1"
+        }
+    }
+}

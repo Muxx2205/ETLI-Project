@@ -1,0 +1,45 @@
+html {
+  direction: rtl; }
+
+body {
+  text-align: right; }
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  letter-spacing: -0.8px !important; }
+
+.frc-btn svg {
+  transform: rotate(180deg);
+  margin-left: 0;
+  margin-right: 2rem; }
+
+.frc-btn::after {
+  right: unset;
+  left: -22%;
+  transform: rotateZ(-13deg); }
+
+.go-up {
+  right: unset;
+  left: 2%; }
+
+.contact-us {
+  margin-top: 5rem; }
+  .contact-us__heading-title::after {
+    left: unset;
+    right: 0; }
+  .contact-us__form select {
+    background-position: calc(100% - (100% - 0.75rem)) center !important; 
+    background-color: #FFFFFF;
+  }
+  .contact-us__form__action-button {
+    padding: 1.5rem 2.5rem 1.5rem 1rem; }
+  .contact-us__locations__heading__tabs-item:not(:first-of-type) {
+    margin-left: 0;
+    margin-right: 2rem; }
+  .contact-us__locations__content__heading {
+    right: unset;
+    left: 0; }

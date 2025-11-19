@@ -1,0 +1,40 @@
+html {
+  direction: rtl; }
+
+body {
+  text-align: right; }
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  letter-spacing: -0.8px !important; }
+
+.frc-btn svg {
+  transform: rotate(180deg);
+  margin-left: 0;
+  margin-right: 2rem; }
+
+.frc-btn::after {
+  right: unset;
+  left: -22%;
+  transform: rotateZ(-13deg); }
+
+.go-up {
+  right: unset;
+  left: 2%; }
+
+.faqs__box::before {
+  left: unset;
+  right: 0; }
+
+.faqs__box-head-icon {
+  right: unset;
+  left: 2rem; }
+
+@media only screen and (max-width: 768px) {
+  .faqs__box-head-icon {
+    right: unset;
+    left: 0; } }

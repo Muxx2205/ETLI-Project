@@ -1,0 +1,7 @@
+Bundle-Name: edelweiss-funds-nav-history-web
+Bundle-SymbolicName: edelweiss.funds.nav.history.web
+Bundle-Version: 1.0.0
+Export-Package: edelweiss.funds.nav.history.web.constants
+Provide-Capability:\
+	liferay.language.resources;\
+		resource.bundle.base.name="content.Language"

@@ -1,0 +1,24 @@
+import com.liferay.fragment.model.FragmentEntryLink
+import com.liferay.fragment.service.FragmentEntryLinkLocalServiceUtil
+
+try {
+    def fragmentEntryLinks = FragmentEntryLinkLocalServiceUtil.getFragmentEntryLinks(-1, -1)
+	
+	out.println("Total Length : "+fragmentEntryLinks .size());
+	def oldText = "You have a period of 15 days from the date of the receipt of the policy document. Policies will have a free look period for 30 days in case of electronic policies and policies obtained through distance mode/marketing."
+	def newText = "You have a freelook period of 30 days from the date of the receipt of the policy document for the policy issued after 1st April, 2024 and processing TAT for same is 7 days."
+    
+    fragmentEntryLinks.each { FragmentEntryLink fragmentEntryLink ->
+        def editableValues = fragmentEntryLink.getEditableValues()
+        if (editableValues != null && editableValues.contains(oldText)) {
+            editableValues = editableValues.replace(oldText, newText)
+
+            out.println("Updated fragment entry link: " + fragmentEntryLink.getFragmentEntryLinkId())
+			
+			fragmentEntryLink.setEditableValues(editableValues)
+            FragmentEntryLinkLocalServiceUtil.updateFragmentEntryLink(fragmentEntryLink)
+        }
+    }
+} catch (Exception e) {
+	out.println("Error updating fragment entry links: " + e.getMessage());
+}

@@ -1,0 +1,132 @@
+.services-page {
+  padding: 5rem 0; }
+  .services-page__cards {
+    padding: 5rem 0; }
+  .services-page__card {
+    border-radius: 2rem;
+    background-color: var(--main-white);
+    box-shadow: 26px 64px 87px rgba(0, 0, 0, 0.08);
+    min-height: 30rem;
+    padding: 3rem;
+    padding-bottom: 7rem;
+    position: relative;
+    overflow: hidden; }
+    .services-page__card-container {
+      width: 100%;
+      position: relative;
+      border: 1px solid var(--main-b-gray);
+      border-radius: 2rem;
+      transition: all 0.3s ease-in-out;
+      margin: 3rem 0; }
+      .services-page__card-container svg {
+        height: 3rem;
+        width: 3rem; }
+      .services-page__card-container path {
+        transition: all 0.3s ease-in-out; }
+      .services-page__card-container:hover {
+        border-color: var(--main-gold-primary);
+        background-color: var(--main-gold-primary); }
+        .services-page__card-container:hover path {
+          fill: var(--main-gold-primary); }
+        .services-page__card-container:hover .services-page__card {
+          border-color: transparent; }
+          .services-page__card-container:hover .services-page__card::before {
+            transform: scale(48); }
+          .services-page__card-container:hover .services-page__card-heading, .services-page__card-container:hover .services-page__card-description, .services-page__card-container:hover .services-page__card-view-more {
+            color: var(--main-white); }
+            .services-page__card-container:hover .services-page__card-heading::after, .services-page__card-container:hover .services-page__card-description::after, .services-page__card-container:hover .services-page__card-view-more::after {
+              background-color: var(--main-white); }
+          .services-page__card-container:hover .services-page__card-icon {
+            background-color: var(--main-white); }
+        .services-page__card-container:hover .services-page__card-button {
+          background-color: var(--main-off-white) !important;
+          color: var(--main-gold-primary); }
+          .services-page__card-container:hover .services-page__card-button svg,
+          .services-page__card-container:hover .services-page__card-button path {
+            fill: var(--main-gold-primary); }
+          .services-page__card-container:hover .services-page__card-button::after {
+            background-color: var(--main-white); }
+    .services-page__card::before {
+      transition: all 0.3s ease-in-out;
+      content: "";
+      position: absolute;
+      bottom: -1px;
+      right: -1px;
+      background-color: var(--main-gold-primary);
+      height: 5rem;
+      width: 5rem;
+      border-radius: 0.8rem;
+      display: block; }
+    .services-page__card-icon {
+      background-color: var(--main-beige);
+      height: 6rem;
+      width: 6rem;
+      border-radius: 1rem;
+      margin-left: 2rem;
+      position: absolute;
+      top: 0;
+      transform: translateY(-50%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 999;
+      align-items: flex-end;
+      padding-bottom: 1.25rem;
+      transition: all 0.3s ease-in-out; }
+    .services-page__card-heading {
+      margin-top: 4rem;
+      font-size: 3rem;
+      font-weight: 700;
+      position: relative;
+      margin-bottom: 2rem;
+      padding-bottom: 2rem;
+      transition: all 0.4s ease-in-out; }
+
+      .services-page__card-heading::after {
+        content: "";
+        height: 4px;
+        border-radius: 5px;
+        width: 6rem;
+        background-color: var(--main-gold-primary);
+        position: absolute;
+        bottom: 0;
+        left: 0;
+      }
+     
+    .services-page__card-description {
+      font-size: 1.7rem;
+      color: var(--main-light-gray);
+      position: relative;
+      z-index: 999;
+      transition: all 0.4s ease-in-out;
+      margin: 0; }
+    .services-page__card-button {
+      margin-top: 1rem;
+      position: absolute;
+      bottom: -1px;
+      right: -1px; }
+    .services-page__card-actions {
+      margin: 0 -3rem; }
+    .services-page__card-view-more {
+      font-size: 1.7rem;
+      font-weight: 700;
+      color: var(--main-gold-primary);
+      margin-top: 2rem;
+      display: inline-block;
+      transition: all 0.1s ease-in-out;
+      position: relative;
+      z-index: 999;
+      transition: all 0.4s ease-in-out; }
+      .services-page__card-view-more:hover {
+        color: var(--main-gold-light); }
+
+@media only screen and (max-width: 768px) {
+  .services-page {
+    padding: 0 !important; }
+    .services-page__card-heading::after {
+      width: 100% !important;
+    } 
+    .services-page__card {
+      padding-bottom: 10rem;
+    }
+  }

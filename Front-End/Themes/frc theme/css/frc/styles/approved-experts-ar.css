@@ -1,0 +1,41 @@
+html {
+  direction: rtl; }
+
+body {
+  text-align: right; }
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  letter-spacing: -0.8px !important; }
+
+.frc-btn svg {
+  transform: rotate(90deg);
+  margin-left: 0;
+  margin-right: 2rem; }
+
+.frc-btn::after {
+  right: unset;
+  left: -22%;
+  transform: rotateZ(-13deg); }
+
+.go-up {
+  right: unset;
+  left: 2%; }
+
+.expert-list__card-language > span {
+  margin-right: 0;
+  margin-left: .5rem; }
+
+.expert-list__card-abc {
+  left: unset;
+  right: 2rem; }
+
+.expert-list__action-button {
+  padding: 1.5rem 1rem 1.5rem 1rem; }
+
+.expert-list__search input {
+  padding: 1rem 2rem 1rem 5rem !important; }

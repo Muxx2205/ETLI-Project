@@ -1,0 +1,40 @@
+.membership-boxes {
+  padding: 5rem 0; }
+  .membership-boxes__cards {
+    padding: 3rem 0;
+    margin: 0 -3.16555%;
+    justify-content: unset !important; }
+  .membership-boxes__card {
+    box-shadow: var(--main-shadow);
+    border-radius: var(--main-radius);
+    border: var(--gray-border);
+    width: 27%;
+    min-height: 25rem;
+    background: var(--main-white);
+    padding: 2rem;
+    margin: 3rem 3.16555%; }
+    .membership-boxes__card-title {
+      font-size: 2.4rem;
+      font-weight: 700;
+      color: var(--main-dark);
+      margin: 0;
+      margin-top: 2rem; }
+    .membership-boxes__card-text {
+      font-size: 1.6rem;
+      color: var(--main-light-gray);
+      margin-top: 1rem; }
+    .membership-boxes__card-subtitle {
+      font-size: 1.6rem;
+      color: var(--main-gold-primary);
+      margin: 0;
+      margin-top: 2rem;
+      font-weight: 700; }
+    .membership-boxes__card-icon {
+      margin-bottom: 1rem; }
+    .membership-boxes__card-button {
+      margin-top: 2rem; }
+  .membership-boxes__action {
+    display: flex;
+    justify-content: center; }
+    .membership-boxes__action-button {
+      padding: 1.5rem 1rem 1.5rem 2rem; }

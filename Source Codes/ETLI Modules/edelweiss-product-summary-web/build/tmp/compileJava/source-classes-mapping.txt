@@ -1,0 +1,17 @@
+in/edelweiss/product/summary/web/portlet/EdelweissProductSummaryWebPortlet.java
+ in.edelweiss.product.summary.web.portlet.EdelweissProductSummaryWebPortlet
+in/edelweiss/product/summary/web/mvc/command/EdelweissProductSummaryGenratePolicyResourceCommand.java
+ in.edelweiss.product.summary.web.mvc.command.EdelweissProductSummaryGenratePolicyResourceCommand
+in/edelweiss/product/summary/web/configuration/Configuration.java
+ in.edelweiss.product.summary.web.configuration.Configuration
+in/edelweiss/product/summary/web/constants/EdelweissProductSummaryWebPortletKeys.java
+ in.edelweiss.product.summary.web.constants.EdelweissProductSummaryWebPortletKeys
+in/edelweiss/product/summary/web/util/EdelweissProductSummaryUtil.java
+ in.edelweiss.product.summary.web.util.EdelweissProductSummaryUtil
+in/edelweiss/product/summary/web/mvc/command/EdelweissProductSummaryEditDetailsActionCommand.java
+ in.edelweiss.product.summary.web.mvc.command.EdelweissProductSummaryEditDetailsActionCommand
+in/edelweiss/product/summary/web/mvc/command/EdelweissProductSummaryRenderCommand.java
+ in.edelweiss.product.summary.web.mvc.command.EdelweissProductSummaryRenderCommand
+ in.edelweiss.product.summary.web.mvc.command.EdelweissProductSummaryRenderCommand$1
+in/edelweiss/product/summary/web/mvc/command/EdelweissProductSummaryActionCommand.java
+ in.edelweiss.product.summary.web.mvc.command.EdelweissProductSummaryActionCommand

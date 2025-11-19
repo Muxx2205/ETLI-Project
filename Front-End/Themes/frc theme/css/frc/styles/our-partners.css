@@ -1,0 +1,26 @@
+.our-partners {
+  padding: 5rem 0; }
+  .our-partners-light {
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(240, 240, 240, 0.5) 100%); }
+  .our-partners__boxes {
+    padding: 3rem 0;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -2.5%; }
+  .our-partners__box {
+    border: 1px solid #BDBDBD;
+    padding: 2rem;
+    border-radius: 1rem;
+    width: 28.3333%;
+    text-align: center;
+    margin: 2.5rem 2.5%; }
+    .our-partners__box img {
+      width: 100%;
+      height: auto;
+      object-fit: cover; }
+
+@media only screen and (max-width: 768px) {
+  .our-partners {
+    padding: 3rem 0; }
+    .our-partners__box {
+      width: 45% !important; } }

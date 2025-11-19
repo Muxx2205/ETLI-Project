@@ -1,0 +1,34 @@
+html {
+  direction: rtl; }
+
+body {
+  text-align: right; }
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  letter-spacing: -0.8px !important; }
+
+.frc-btn svg {
+  transform: rotate(180deg);
+  margin-left: 0;
+  margin-right: 2rem; }
+
+.frc-btn::after {
+  right: unset;
+  left: -22%;
+  transform: rotateZ(-13deg); }
+
+.go-up {
+  right: unset;
+  left: 2%; }
+
+.service-card__procedure__item-icon img {
+  transform: rotate(180deg); }
+
+.service-card__procedure__item-text {
+  margin-left: 0;
+  margin-right: 2rem; }

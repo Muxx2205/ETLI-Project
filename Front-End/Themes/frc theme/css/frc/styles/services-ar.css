@@ -1,0 +1,52 @@
+html {
+  direction: rtl; }
+
+body {
+  text-align: right; }
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  letter-spacing: -0.8px !important; }
+
+.frc-btn svg {
+  transform: rotate(180deg);
+  margin-left: 0;
+  margin-right: 2rem; }
+
+.frc-btn::after {
+  right: unset;
+  left: -22%;
+  transform: rotateZ(-13deg); }
+
+.go-up {
+  right: unset;
+  left: 2%; }
+
+.main__intro__links {
+  left: unset;
+  right: 2%; }
+
+.main__intro__apps {
+  left: unset;
+  right: unset;
+  left: 2%; }
+
+.main__intro__content-route {
+  letter-spacing: -0.8px !important; }
+
+.services-page {
+  padding: 5rem 0; }
+  .services-page__card::before {
+    right: unset;
+    left: -1px; }
+  .services-page__card-heading::after {
+    left: unset;
+    right: 0; }
+  .services-page__card-button {
+    position: absolute !important;
+    right: unset;
+    left: -1px; }

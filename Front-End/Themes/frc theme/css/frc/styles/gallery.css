@@ -1,0 +1,14 @@
+.gallery {
+  padding-bottom: 5rem; }
+  .gallery__list {
+    padding: 3rem 0; }
+    .gallery__list-image {
+      margin-bottom: 2rem; }
+      .gallery__list-image-small {
+        width: 29%; }
+      .gallery__list-image-big {
+        width: 69%; }
+      .gallery__list-image img {
+        object-fit: cover;
+        width: 100%;
+        height: auto; }

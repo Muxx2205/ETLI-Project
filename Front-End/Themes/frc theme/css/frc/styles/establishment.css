@@ -1,0 +1,11 @@
+.establishment__intro-title br {
+  display: none; }
+
+.establishment__heading {
+  width: 95%; }
+
+@media only screen and (max-width: 768px) {
+  .establishment__intro-title br {
+    display: inline-block; }
+  .establishment__heading {
+    width: 100% !important; } }

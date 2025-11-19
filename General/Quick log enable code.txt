@@ -1,0 +1,86 @@
+		const submissions = [
+			{ loggerName: 'in.edelweiss.application.tracker.mvc.command', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.application.tracker.portlet', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.application.tracker.util', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.common.util', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.product.buy.util', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.product.buy.web.mvc.commands', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.product.buy.web.portlet.action', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.product.customize.web.helper', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.product.customize.web.mvc.commands', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.product.customize.web.portlet', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.product.enquiry.web.portlet', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.product.enquiry.web.portlet.action', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.product.quote', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.product.quote.web', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.product.quote.web.mvc.command', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.product.quote.web.portlet', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.product.quote.web.util', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.product.summary.web.mvc.command', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.product.summary.web.portlet', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.product.summary.web.util', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.proposal.form.commands', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.proposal.form.company.model', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.proposal.form.dropdown.model', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.proposal.form.pf.model', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.proposal.form.portlet', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.register.enach.actions', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.register.enach.filter', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.register.enach.portlet', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.register.enach.resources', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.register.enach.util', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.renewal.policy', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.renewal.policy.action', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.renewal.policy.filter', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.renewal.policy.util', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.renewal.policy.web.portlet', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.soft.login.filter', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.soft.login.portlet', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.soft.login.util', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.system.configurations', logLevel: 'ALL' },
+			{ loggerName: 'in.edelweiss.tokio.common.util', logLevel: 'ALL' },
+			{ loggerName: 'com.edelweiss.http.core.api', logLevel: 'ALL' },
+			{ loggerName: 'com.edelweiss.http.core.component.api', logLevel: 'ALL' },
+			{ loggerName: 'com.edelweiss.http.core.component.service', logLevel: 'ALL' },
+			{ loggerName: 'com.edelweiss.http.core.exception', logLevel: 'ALL' },
+			{ loggerName: 'com.edelweiss.http.core.impl', logLevel: 'ALL' }
+		];
+
+
+		console.log("submissions length :: "+submissions.length);
+        // Function to submit the form with the specified values
+        function submitForm(submission) {
+            return new Promise((resolve, reject) => {
+                const form = $('#_com_liferay_server_admin_web_portlet_ServerAdminPortlet_fm');
+                $('#_com_liferay_server_admin_web_portlet_ServerAdminPortlet_loggerName').val(submission.loggerName);
+                $('#_com_liferay_server_admin_web_portlet_ServerAdminPortlet_priority').val(submission.logLevel);
+
+                $.ajax({
+                    url: form.attr('action'),
+                    type: form.attr('method'),
+                    data: form.serialize(),
+                    success: function(response) {
+                        resolve(response);
+                    },
+                    error: function(error) {
+                        reject(error);
+                    }
+                });
+            });
+        }
+
+        // Iterate through the submissions and submit the form for each set of values
+        async function submitAllForms() {
+            for (const submission of submissions) {
+                try {
+                    const response = await submitForm(submission);
+                    console.log(`Successfully submitted: ${submission.loggerName}`);
+                } catch (error) {
+                    console.error(`Error submitting: ${submission.loggerName}`, error);
+                }
+            }
+			
+			console.log("Submit Opertion Done");
+        }
+
+        submitAllForms();

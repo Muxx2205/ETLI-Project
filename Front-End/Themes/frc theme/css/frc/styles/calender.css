@@ -1,0 +1,139 @@
+#caleandar {
+  direction: ltr; }
+
+.cld-main {
+  width: 100%; }
+
+.cld-main a {
+  color: #7B00FF; }
+
+.cld-datetime {
+  position: relative;
+  width: 66%;
+  min-width: 100px;
+  max-width: 300px;
+  margin: auto;
+  overflow: hidden;
+  margin-bottom: 3rem;
+  display: flex;
+  justify-content: center;
+  align-items: center; }
+
+.cld-datetime .today {
+  position: relative;
+  float: left;
+  margin: 0;
+  text-align: center;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--main-light-gray);
+  margin: 0 1rem; }
+
+.cld-nav {
+  position: relative;
+  width: 20px;
+  height: 20px;
+  margin-top: 2px; }
+
+.cld-nav:hover {
+  cursor: pointer; }
+
+.cld-nav:hover svg path {
+  stroke: var(--main-light-gray); }
+
+.cld-rwd {
+  float: right;
+  order: 1; }
+
+.cld-fwd {
+  float: right;
+  order: 2; }
+
+.cld-labels {
+  margin-bottom: 2rem; }
+
+.cld-labels, .cld-days {
+  padding-left: 0; }
+
+.cld-label, .cld-day {
+  box-sizing: border-box;
+  display: inline-block;
+  width: 14.28%;
+  text-align: center; }
+
+.cld-day {
+  display: block;
+  float: left;
+  position: relative;
+  margin: 0;
+  padding: 5px;
+  height: 60px;
+  border: 1px solid #ededed;
+  cursor: pointer; }
+
+.cld-day.event p {
+  text-align: left;
+  color: var(--main-white); }
+
+.cld-day.event::after {
+  content: '';
+  position: absolute;
+  background-color: #cecece;
+  width: 100%;
+  height: 2rem;
+  top: -1px;
+  z-index: -1;
+  left: 0; }
+
+.cld-day.clickable:hover {
+  cursor: pointer; }
+
+.cld-day.today {
+  border: none;
+  background-color: #ededed; }
+
+.cld-day.disableDay {
+  opacity: 0.5; }
+
+.cld-day.nextMonth, .cld-day.prevMonth {
+  opacity: 0.33; }
+
+.cld-number {
+  margin: 0;
+  text-align: right; }
+
+.cld-title {
+  font-size: 10px;
+  display: block;
+  margin: 0;
+  font-weight: normal; }
+
+.cld-day:hover {
+  background: #f2f2f2; }
+
+.cld-day:hover p {
+  color: #212529; }
+
+.cld-number.eventday {
+  font-weight: bold; }
+
+.cld-number.eventday:hover {
+  background: #f2f2f2; }
+
+@media only screen and (max-width: 1200px) {
+  .cld-day {
+    height: 40px; } }
+
+@media only screen and (max-width: 768px) {
+  .cld-day {
+    height: 66px; }
+  .cld-datetime {
+    width: 100% !important; } }
+
+@media only screen and (max-width: 480px) {
+  .cld-day {
+    height: 40px; } }
+
+@media only screen and (max-width: 380px) {
+  .cld-day {
+    height: 35px; } }

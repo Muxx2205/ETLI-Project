@@ -1,0 +1,28 @@
+import com.liferay.portal.kernel.util.WebKeys
+import com.liferay.portal.kernel.theme.ThemeDisplay
+import com.liferay.journal.model.JournalArticle
+import com.liferay.journal.service.JournalArticleLocalServiceUtil
+import com.liferay.portal.kernel.service.ServiceContext;
+ 
+ 
+def themeDisplay = actionRequest.getAttribute(WebKeys.THEME_DISPLAY) as ThemeDisplay
+List<JournalArticle> jaList = JournalArticleLocalServiceUtil.getArticles()
+ 
+out.println(jaList .size());
+def oldText = "You have a period of 15 days from the date of the receipt of the policy document. Policies will have a free look period for 30 days in case of electronic policies and policies obtained through distance mode/marketing."
+def newText = "You have a freelook period of 30 days from the date of the receipt of the policy document for the policy issued after 1st April, 2024 and processing TAT for same is 7 days."
+ 
+jaList.each { ja ->
+	def groupId = ja.getGroupId()
+	ServiceContext serviceContext = new ServiceContext();
+	serviceContext.setScopeGroupId(groupId);
+	serviceContext.setUserId(themeDisplay.getUserId());
+    def articleContent = ja.getContent()
+    def updatedContent = articleContent.replaceAll(oldText, newText)
+	try {
+	
+    JournalArticleLocalServiceUtil.updateArticle(ja.getUserId(), groupId, ja.getFolderId(), ja.getArticleId(), ja.getVersion(), updatedContent, serviceContext)
+	} catch (Exception e) {
+		out.println(e.getMessage());
+	}
+}

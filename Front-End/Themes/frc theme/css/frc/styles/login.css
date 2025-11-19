@@ -1,0 +1,304 @@
+.main__intro {
+  position: relative;
+  margin-top: -6rem;
+  padding: 12rem 0 5rem 0;
+  background-image: linear-gradient(180deg, rgba(181, 138, 53, 0.2) 26.44%, rgba(201, 155, 64, 0) 95.33%); }
+  .main__intro::before {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 6rem;
+    content: "";
+    background-color: var(--main-darken);
+    z-index: 99; }
+  .main__intro__content {
+    width: 47%; }
+    .main__intro__content-route {
+      color: var(--main-light-gray);
+      font-size: 1.2rem;
+      text-transform: uppercase;
+      font-weight: 700;
+      margin-bottom: 0.5rem;
+      letter-spacing: 2px; }
+      .main__intro__content-route-active {
+        color: var(--main-gold-primary); }
+    .main__intro__content-title {
+      font-size: 4.5rem;
+      color: var(--main-dark);
+      font-weight: 700;
+      margin-bottom: 1rem; }
+    .main__intro__content-subtitle {
+      color: var(--main-dark);
+      font-weight: 700;
+      font-size: 1.6rem;
+      margin-bottom: 1rem; }
+    .main__intro__content-description {
+      font-size: 1.6rem;
+      color: var(--main-dark); }
+  .main__intro__image {
+    width: 45%; }
+    .main__intro__image img {
+      object-fit: cover;
+      width: 100%;
+      height: auto; }
+  .main__intro__icon {
+    width: 15rem; }
+    .main__intro__icon img {
+      object-fit: cover;
+      width: 100%;
+      height: auto; }
+  .main__intro__review {
+    align-self: center; }
+    .main__intro__review-title {
+      font-size: 2.4rem;
+      color: var(--main-dark);
+      font-weight: 700;
+      margin-bottom: 2rem; }
+    .main__intro__review__rating {
+      margin: 0 -0.5rem; }
+      .main__intro__review__rating > li {
+        margin: 0 0.5rem; }
+        .main__intro__review__rating > li > img {
+          width: 4rem; }
+    .main__intro__review__action {
+      display: flex;
+      justify-content: flex-end;
+      margin-top: 3rem; }
+      .main__intro__review__action-ar {
+        justify-content: flex-start; }
+  .main__intro__links {
+    position: absolute;
+    left: 2%;
+    top: 25%; }
+    .main__intro__links-item {
+      margin: 2rem 0; }
+      .main__intro__links-item svg {
+        width: 2rem;
+        height: 2rem;
+        z-index: 1; }
+      .main__intro__links-item:hover path {
+        fill: var(--main-gold-primary); }
+      .main__intro__links-item path {
+        transition: all 0.1s ease-in-out; 
+  fill: var(--main-darken);
+}
+  .main__intro__apps {
+    left: unset;
+    right: 2%; }
+
+@media only screen and (max-width: 768px) {
+  .main__intro {
+    margin-top: 0;
+    padding: 5rem 0; }
+    .main__intro__wrapper {
+      flex-direction: column;
+      align-items: flex-start !important; }
+    .main__intro__content {
+      width: 100%;
+      margin-bottom: 3rem; }
+    .main__intro__image {
+      width: 100%; }
+    .main__intro__links {
+      display: none; }
+
+      .main__intro__tools {
+        top: -3px;
+        display: flex;
+        justify-content: space-between;
+        padding: 1rem;
+        background-color: var(--main-white);
+        border-radius: 0;
+        border-top: 1px solid #dbdbdb;
+        left: 0;
+        right: 0;
+        width: 100%;
+        padding-left: 5%;
+        padding-right: 5%;
+      }
+      .main__intro__tools svg,.main__intro__tools path {
+        fill: var(--main-gold-primary);
+      }
+            .main__intro__icon {
+      order: -1;
+      margin-bottom: 3rem; }
+    .main__intro::before {
+      content: unset; }
+    .main__intro__review {
+      align-self: flex-start; } }
+
+.login {
+  padding: 5rem 0; }
+  .login__form__input {
+    width: 49%; }
+    .login__form__input-subject {
+      width: 100%; }
+  .login__form__textarea {
+    width: 100%; }
+  .login__form__select {
+    position: relative; }
+  .login__form input, .login__form textarea, .login__form select {
+    border: var(--gray-border);
+    border-radius: var(--main-small-radius);
+    padding: .5rem 1rem;
+    height: 4.5rem;
+    font-size: 1.6rem;
+    color: var(--main-light-gray);
+    transition: all .2s ease-in-out; }
+    .login__form input::placeholder, .login__form textarea::placeholder, .login__form select::placeholder {
+      font-size: 1.6rem;
+      color: var(--main-light-gray); }
+    .login__form input:focus, .login__form input:focus-visible, .login__form textarea:focus, .login__form textarea:focus-visible, .login__form select:focus, .login__form select:focus-visible {
+      box-shadow: none;
+      outline: none;
+      border: var(--gray-border); }
+    .login__form input:focus, .login__form textarea:focus, .login__form select:focus {
+      box-shadow: 0 0 0 0.5px var(--main-gold-light);
+      border-color: var(--main-gold-light); }
+  .login__form textarea {
+    width: 100%;
+    resize: unset;
+    height: auto; }
+  .login__form select {
+    width: 100%;
+    cursor: pointer;
+    background: url("../../assets/icons/down-arrow.svg") no-repeat;
+    background-position: calc(100% - 0.75rem) center !important;
+    -moz-appearance: none !important;
+    -webkit-appearance: none !important;
+    appearance: none !important; }
+    .login__form  label {
+      font-size: 1.6rem;
+      color: var(--main-dark);
+      font-weight: 400;
+      margin-bottom: 1rem;
+    }
+  .login__form__group {
+    margin-bottom: 2rem; }
+  .login__form__action-button {
+    padding: 1.5rem 1rem 1.5rem 2.5rem; }
+  .login__form-note {
+    font-size: 1.6rem;
+    color: var(--main-dark-gray); }
+
+@media only screen and (max-width: 480px) {
+  .login__form__group {
+    flex-direction: column;
+    margin: 0; }
+  .login__form__input {
+    width: 100% !important;
+    margin-bottom: 2rem; }
+  .login__form__textarea {
+    margin-bottom: 2rem; } }
+
+
+
+
+
+
+.login__form__group-checkbox label {
+  margin-bottom: 0 !important;
+}
+
+
+.login__form__group-checkbox input {
+  padding: 0;
+  height: initial;
+  width: initial;
+  margin-bottom: 0;
+  display: none;
+  cursor: pointer;
+}
+
+.login__form__group-checkbox label {
+  position: relative;
+  cursor: pointer;
+}
+
+.login__form__group-checkbox label:before {
+  content:'';
+  -webkit-appearance: none;
+  background-color: transparent;
+  border: 2px solid var(--main-gold-light); ;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05), inset 0px -15px 10px -12px rgba(0, 0, 0, 0.05);
+  padding: 10px;
+  display: inline-block;
+  position: relative;
+  vertical-align: middle;
+  cursor: pointer;
+  margin-right: 5px;
+  border-radius: .2rem;
+}
+
+.login__form__group-checkbox input:checked + label:after {
+  content: '';
+  display: block;
+  position: absolute;
+  top: 5px;
+  left: 9px;
+  width: 6px;
+  height: 14px;
+  border: solid var(--main-gold-light) ;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+
+
+.login__form__group-radio:not(:first-of-type) {
+  margin-left: 1.5rem;
+}
+.login__form__group-radio label {
+ margin-bottom: 0 !important;
+}
+
+.login__form__group-radio [type="radio"]:checked,
+.login__form__group-radio [type="radio"]:not(:checked) {
+    position: absolute;
+    left: -9999px;
+}
+.login__form__group-radio [type="radio"]:checked + label,
+.login__form__group-radio [type="radio"]:not(:checked) + label
+{
+    position: relative;
+    padding-left: 28px;
+    cursor: pointer;
+    line-height: 20px;
+    display: inline-block;
+    color: #666;
+}
+.login__form__group-radio [type="radio"]:checked + label:before,
+.login__form__group-radio [type="radio"]:not(:checked) + label:before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 2rem;
+    height: 2rem;
+    border: 1px solid var(--main-gold-light) ;
+    border-radius: 100%;
+    background: var(--main-white);;
+}
+.login__form__group-radio [type="radio"]:checked + label:after,
+.login__form__group-radio [type="radio"]:not(:checked) + label:after {
+    content: '';
+    width: 1.2rem;
+    height: 1.2rem;
+    background: var(--main-gold-light) ;
+    position: absolute;
+    top: 4px;
+    left: 4px;
+    border-radius: 100%;
+    -webkit-transition: all 0.2s ease;
+    transition: all 0.2s ease;
+}
+.login__form__group-radio [type="radio"]:not(:checked) + label:after {
+    opacity: 0;
+    -webkit-transform: scale(0);
+    transform: scale(0);
+}
+.login__form__group-radio [type="radio"]:checked + label:after {
+    opacity: 1;
+    -webkit-transform: scale(1);
+    transform: scale(1);
+}

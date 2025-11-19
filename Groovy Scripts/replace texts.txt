@@ -1,0 +1,16 @@
+Replaced texts
+
+old text : Edelweiss Life Insurance Company Limited
+new text : Edelweiss Life Insurance Company Limited (formerly known as ‘Edelweiss Tokio Life Insurance Company Limited’).
+
+old text : ** - Claim statistics are for Financial Year 2022-23
+new text : ** - Claim statistics are for Financial Year 2023-24
+
+old text : Our Promise of Integrity- 99.20% Claim Settlement Ratio** for FY 2023
+new text : Our Promise of Integrity- 99.23% Claim Settlement Ratio** for FY 2024
+
+old text : 99.20% Claim Settlement Ratio**
+new text : 99.23% Claim Settlement Ratio**
+
+old text : You have a period of 15 days from the date of the receipt of the policy document. Policies will have a free look period for 30 days in case of electronic policies and policies obtained through distance mode/marketing.
+new text : You have a freelook period of 30 days from the date of the receipt of the policy document for the policy issued after 1st April, 2024 and processing TAT for same is 7 days.

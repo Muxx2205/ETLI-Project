@@ -1,0 +1,40 @@
+import com.liferay.blogs.model.BlogsEntry
+import com.liferay.blogs.service.BlogsEntryLocalServiceUtil
+import com.liferay.portal.kernel.workflow.WorkflowConstants
+import java.util.Date
+import java.text.SimpleDateFormat
+
+// Define the date format
+def dateFormat = new SimpleDateFormat("yyyy-MM-dd")
+def outputDateFormat = new SimpleDateFormat("dd-MM-yyyy")
+
+// Define start and end dates
+Date startDate = dateFormat.parse("2023-04-01")
+Date endDate = dateFormat.parse("2024-03-31")
+
+// Fetch all blog entries
+List<BlogsEntry> blogEntries = BlogsEntryLocalServiceUtil.getBlogsEntries(-1, -1)
+
+// Filter blog entries within the date range and with published status
+List<BlogsEntry> filteredBlogEntries = blogEntries.findAll { entry ->
+    entry.displayDate.after(startDate) && entry.displayDate.before(endDate) && entry.status == WorkflowConstants.STATUS_APPROVED
+}
+
+// Filter blog entries within the date range and with published status
+List<BlogsEntry> filteredPendingBlogEntries = blogEntries.findAll { entry ->
+    entry.displayDate.after(startDate) && entry.displayDate.before(endDate) && entry.status == WorkflowConstants.STATUS_DRAFT
+}
+
+// Count the filtered blog entries
+int count = filteredBlogEntries.size()
+
+// Count the filtered blog entries
+int pendingCount = filteredPendingBlogEntries.size()
+
+// Format the dates for output
+String formattedStartDate = outputDateFormat.format(startDate)
+String formattedEndDate = outputDateFormat.format(endDate)
+
+// Print the count with formatted dates
+println "Number of blog approved entries between ${formattedStartDate} and ${formattedEndDate}: ${count}"
+println "Number of blog Draft entries between ${formattedStartDate} and ${formattedEndDate}: ${pendingCount}"

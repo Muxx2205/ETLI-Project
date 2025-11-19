@@ -1,0 +1,93 @@
+.approved-experts-page {
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0) -1.39%, rgba(251, 239, 213, 0.25) 53.52%, rgba(255, 255, 255, 0) 104.03%);
+  padding: 10rem 0; }
+  .approved-experts-page__search input {
+    padding: 1rem 5rem 1rem 2rem; }
+  .approved-experts-page .main__search-ar input {
+    padding: 1rem 2rem 1rem 5rem; }
+  .approved-experts-page .main__search-ar .main__search-switch-language {
+    border-right: unset;
+    border-left: 1px solid var(--main-off-white); }
+
+@media only screen and (max-width: 768px) {
+  .approved-experts-page {
+    padding: 0 0 2rem 0; } }
+
+.expert-list {
+  padding: 5rem 0; }
+  .expert-list__cards {
+    padding: 3rem 0;
+    margin: 0 -3.16555%;
+    justify-content: unset !important; }
+  .expert-list__card {
+    width: 27%;
+    min-height: 25rem;
+    border: var(--gray-border);
+    background: var(--main-white);
+    border-radius: var(--main-radius);
+    padding: 2rem;
+    position: relative;
+    box-shadow: var(--main-shadow);
+    margin: 3rem 3.16555%; }
+    .expert-list__card-title {
+      font-size: 2.8rem;
+      font-weight: 700;
+      color: var(--main-dark);
+      margin: 0;
+      margin-top: 1rem; }
+    .expert-list__card-experience {
+      font-size: 1.6rem;
+      color: var(--main-light-gray);
+      margin-bottom: 1rem;
+      font-weight: 400;
+      margin: 0;
+      margin-top: 2rem; }
+    .expert-list__card-country {
+      color: var(--main-dark);
+      font-size: 1.6rem;
+      font-weight: 700;
+      margin: 0;
+      margin-top: 2rem; }
+    .expert-list__card-language {
+      color: var(--main-dark);
+      font-size: 1.6rem;
+      font-weight: 700;
+      margin: 0;
+      margin-top: 2rem;
+      margin-bottom: 1rem; }
+      .expert-list__card-language > span {
+        color: var(--main-c-gray);
+        font-weight: 400;
+        margin-right: 0.5rem; }
+    .expert-list__card-abc {
+      position: absolute;
+      top: -2rem;
+      background-color: var(--main-off-white);
+      font-size: 2.2rem;
+      font-weight: 700;
+      left: 2rem;
+      text-align: center;
+      z-index: 1000;
+      color: var(--main-gold-primary);
+      padding: 0.3rem 1.5rem; }
+  .expert-list__action {
+    display: flex;
+    justify-content: center; }
+    .expert-list__action-button {
+      padding: 1.5rem 1rem 1.5rem 2rem; }
+  .expert-list__search input {
+    padding: 1rem 5rem 1rem 2rem; }
+
+@media only screen and (max-width: 768px) {
+  .expert-list__cards {
+    margin: 0 -2.5%; }
+  .expert-list__card {
+    width: 45% !important;
+    margin: 2rem 2.5%; } }
+
+@media only screen and (max-width: 480px) {
+  .expert-list__cards {
+    margin: 0; }
+  .expert-list__card {
+    width: 100% !important;
+    margin: 2rem 0; } }

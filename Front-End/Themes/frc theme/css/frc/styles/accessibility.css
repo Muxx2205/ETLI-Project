@@ -1,0 +1,29 @@
+.accessibility {
+  padding: 5rem 0; }
+  .accessibility__container {
+    padding: 3rem 0; }
+  .accessibility__list {
+    padding: 2rem 0; }
+  .accessibility__item:not(:last-of-type) {
+    margin-bottom: 5rem; }
+  .accessibility__item-title {
+    font-size: 3.6rem;
+    font-weight: 700;
+    margin: 0;
+    color: var(--main-dark);
+    margin: 0rem; }
+  .accessibility__item-icon img {
+    margin-bottom: 1rem; }
+  .accessibility__item-icon span {
+    font-size: 3.6rem;
+    color: var(--main-gold-primary);
+    font-weight: 700; }
+  .accessibility__item-text {
+    font-size: 1.6rem;
+    font-weight: 400;
+    color: var(--main-light-gray);
+    margin-top: 1rem; }
+
+@media only screen and (max-width: 768px) {
+  .accessibility {
+    padding: 0 0 3rem 0; } }

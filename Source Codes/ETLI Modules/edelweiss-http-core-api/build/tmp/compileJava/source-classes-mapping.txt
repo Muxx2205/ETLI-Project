@@ -1,0 +1,8 @@
+com/edelweiss/http/core/exception/ETLIValidationException.java
+ com.edelweiss.http.core.exception.ETLIValidationException
+com/edelweiss/http/core/component/api/APIClient.java
+ com.edelweiss.http.core.component.api.APIClient
+com/edelweiss/http/core/api/ETIPCoreAPI.java
+ com.edelweiss.http.core.api.ETIPCoreAPI
+com/edelweiss/http/core/exception/ETIPSystemException.java
+ com.edelweiss.http.core.exception.ETIPSystemException
